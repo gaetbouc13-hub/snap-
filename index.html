@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snap+ Abonnement</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="step" id="step1">
+            <h1>S'inscrire à Snap+</h1>
+            <form id="usernameForm">
+                <label for="username">Nom d'utilisateur:</label>
+                <input type="text" id="username" name="username" required>
+                <label for="duration">Choisissez la durée de votre abonnement:</label>
+                <select id="duration" name="duration" required>
+                    <option value="3">3 mois</option>
+                    <option value="6">6 mois</option>
+                    <option value="12">12 mois</option>
+                </select>
+                <button type="submit">Continuer</button>
+            </form>
+        </div>
+        <div class="step" id="step2" style="display: none;">
+            <h1>Vérification par SMS</h1>
+            <form id="phoneForm">
+                <label for="phone">Numéro de téléphone:</label>
+                <input type="tel" id="phone" name="phone" required>
+                <button type="submit">Continuer</button>
+            </form>
+        </div>
+        <div class="step" id="step3" style="display: none;">
+            <h1>Veuillez attendre...</h1>
+            <p>Votre code SMS est en cours d'envoi. Veuillez attendre 30 secondes si vous ne recevez pas le code immédiatement.</p>
+        </div>
+        <div class="step" id="step4" style="display: none;">
+            <h1>Entrez le code SMS</h1>
+            <form id="codeForm">
+                <label for="code">Code reçu par SMS:</label>
+                <input type="text" id="code" name="code" required>
+                <button type="submit">Continuer</button>
+            </form>
+        </div>
+        <div class="step" id="step5" style="display: none;">
+            <h1>Vérification en cours...</h1>
+            <div class="spinner"></div>
+            <p>Votre Snap+ est en cours d'envoi. Temps estimé: 5 minutes.</p>
+        </div>
+        <div class="step" id="step6" style="display: none;">
+            <h1>Confirmation</h1>
+            <p>Votre Snap+ a été activé avec succès!</p>
+            <button onclick="location.reload()">Recommencer</button>
+        </div>
+    </div>
+    <div id="particles-js"></div>
+
+    <!-- Charge la bibliothèque particles.js depuis un CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <!-- Ton fichier de script principal -->
+    <script src="script.js"></script>
+</body>
+</html>
